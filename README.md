@@ -46,12 +46,19 @@ El frontend del reporte (Power BI) valida milimétricamente las métricas inyect
 
 ---
 
-## 🚀 Cómo Ejecutar el Proyecto
+## 🚀 Requisitos y Guía de Ejecución
 
-1. Clona este repositorio:
+### 💾 Origen de Datos Obligatorio
+Para ejecutar el pipeline completo en el entorno de desarrollo (Google Colab), es indispensable descargar y subir a la sesión el siguiente dataset original:
+* **Archivo requerido:** `PS_20174392719_1491204439457_log.csv`
+* **Naturaleza de los Datos:** Son datos financieros sintéticos a gran escala generados mediante simuladores basados en patrones y transacciones reales de un servicio comercial de dinero móvil en África. El dataset es ampliamente reconocido en la comunidad internacional de Ciencias de Datos para el entrenamiento de modelos de prevención del delito financiero.
+
+### 🏁 Pasos para Replicar el Entorno
+1. Clona este repositorio en tu máquina local:
    ```bash
    git clone https://github.com
    ```
-2. Carga tus variables de entorno seguras (`NEON_DB_URL`) dentro de la sección de *Secrets* de tu Google Colab.
-3. Ejecuta el cuaderno de Python de forma secuencial para poblar la base de datos en la nube.
-4. Abre el archivo de Power BI y actualiza el origen de datos apuntando a tu clúster de Neon PostgreSQL para refrescar las métricas del tablero
+2. Carga tus variables de entorno seguras (`NEON_DB_URL`) dentro de la sección de *Secrets* (icono de candado) de tu Google Colab.
+3. Sube el archivo de transacciones simuladas `PS_20174392719_1491204439457_log.csv` al almacenamiento temporal de la sesión.
+4. Ejecuta el cuaderno de Python de forma secuencial; el script procesará la información, entrenará el modelo de IA e inyectará los datos limpios en la base de datos cloud.
+5. Abre el archivo de Power BI (`.pbix`) y haz clic en *Actualizar* para sincronizar las métricas con tu propio clúster de Neon PostgreSQL.
