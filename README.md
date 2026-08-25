@@ -51,6 +51,7 @@ El frontend del reporte (Power BI) valida milimétricamente las métricas inyect
 ### 💾 Origen de Datos Obligatorio
 Para ejecutar el pipeline completo en el entorno de desarrollo (Google Colab), es indispensable descargar y subir a la sesión el siguiente dataset original:
 * **Archivo requerido:** `PS_20174392719_1491204439457_log.csv`
+*  **Link de descarga**  https://www.kaggle.com/datasets/ealaxi/paysim1
 * **Naturaleza de los Datos:** Son datos financieros sintéticos a gran escala generados mediante simuladores basados en patrones y transacciones reales de un servicio comercial de dinero móvil en África. El dataset es ampliamente reconocido en la comunidad internacional de Ciencias de Datos para el entrenamiento de modelos de prevención del delito financiero.
 
 ### 🏁 Pasos para Replicar el Entorno
